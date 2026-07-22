@@ -26,7 +26,7 @@ def train_model(X_train, y_train):
 
 def main():
     # Load and preprocess data
-    df = load_data('data/calls.csv')
+    df = load_data('calls.csv')
     df = preprocess_data(df)
     
     # Split features and target
@@ -45,9 +45,8 @@ def main():
     print(classification_report(y_test, y_pred))
     
     # Save model
-    os.makedirs('models', exist_ok=True)
-    joblib.dump(model, 'models/spam_classifier.pkl')
-    print("Model saved to models/spam_classifier.pkl")
+    joblib.dump(model, 'spam_classifier.pkl')
+    print("Model saved to spam_classifier.pkl")
 
 if __name__ == "__main__":
     main()

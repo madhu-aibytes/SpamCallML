@@ -17,7 +17,7 @@ def predict_spam(model, features):
 
 def main():
     # Load model
-    model = load_model('models/spam_classifier.pkl')
+    model = load_model('spam_classifier.pkl')
     
     # Example prediction
     # Replace with actual features

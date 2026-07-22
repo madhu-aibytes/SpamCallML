@@ -28,14 +28,14 @@ wheels/
 *.ipynb
 
 # Data
-data/*.csv
-data/*.json
-data/*.xlsx
+*.csv
+*.json
+*.xlsx
 
 # Models
-models/*.pkl
-models/*.h5
-models/*.joblib
+*.pkl
+*.h5
+*.joblib
 
 # IDE
 .vscode/
