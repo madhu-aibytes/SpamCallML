@@ -7,12 +7,12 @@ MODEL_CONFIG = {
     "n_estimators": 100,
     "random_state": 42,
     "test_size": 0.2,
-    "model_path": "spam_classifier.pkl"
+    "model_path": "models/spam_classifier.pkl"
 }
 
 # Data Configuration
 DATA_CONFIG = {
-    "dataset_path": "calls.csv",
+    "dataset_path": "data/calls.csv",
     "target_column": "label",
     "random_state": 42
 }
@@ -21,5 +21,5 @@ DATA_CONFIG = {
 LOG_CONFIG = {
     "level": "INFO",
     "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
-    "log_file": "spam_call_ml.log"
+    "log_file": "../spam_call_ml.log"
 }
