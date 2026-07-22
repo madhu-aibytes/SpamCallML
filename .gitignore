@@ -1,12 +1,9 @@
-# Python
+﻿# Python
 __pycache__/
 *.py[cod]
-*$py.class
+*.class
 *.so
 .Python
-env/
-venv/
-ENV/
 build/
 develop-eggs/
 dist/
@@ -23,19 +20,10 @@ wheels/
 .installed.cfg
 *.egg
 
-# Jupyter Notebook
-.ipynb_checkpoints
-*.ipynb
-
-# Data
-*.csv
-*.json
-*.xlsx
-
-# Models
-*.pkl
-*.h5
-*.joblib
+# Virtual Environment
+venv/
+env/
+ENV/
 
 # IDE
 .vscode/
@@ -43,6 +31,20 @@ wheels/
 *.swp
 *.swo
 *~
+
+# Data and Models
+calls.csv
+spam_classifier.pkl
+*.pkl
+*.joblib
+
+# Logs
+*.log
+spam_call_ml.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
 
 # OS
 .DS_Store
